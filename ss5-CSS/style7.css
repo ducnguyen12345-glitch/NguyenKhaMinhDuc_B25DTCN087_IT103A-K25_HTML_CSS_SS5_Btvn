@@ -1,0 +1,27 @@
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.div:hover {
+    background-color: #f4f4f9;
+}
+.div h1 {
+    color: #3737ce;
+}
+
+.div p {
+    color: #1e90ff;
+}
+h2 {
+    text-transform: capitalize;
+    color: #1e90ff;
+}
+
+.div-2  .cs1 {
+    color: red;
+}
+
+
+
+

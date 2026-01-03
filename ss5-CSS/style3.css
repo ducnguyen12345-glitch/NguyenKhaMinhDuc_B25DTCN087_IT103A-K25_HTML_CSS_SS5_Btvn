@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.divmain-service {
+    background-color: #f4f4f9;
+}
+
+.divheading-service {
+    
+    text-align: center;
+}
+
+.heading {
+    color: #1e90ff;
+}
+
+.divheading-service p {
+    font-size: 18px;
+}
+
+.spacing-text {
+    letter-spacing: 2px;
+}

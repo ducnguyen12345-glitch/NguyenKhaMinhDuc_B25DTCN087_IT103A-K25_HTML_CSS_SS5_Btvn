@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.header {
+    background-color: #0384c6;
+    color: #fff;
+    text-align: center;
+}
+
+.title {
+    text-transform: uppercase;
+}
+
+.heading {
+    color: #0369a1;
+    text-transform: capitalize;
+}
+
+.activity {
+    color: #53b0ed;
+}
+
+.note {
+    color: rgb(184, 48, 48);
+}
+
+.footer {
+    background-color: #0384c6;
+    color: #fff;
+    text-align: center;
+    text-transform: capitalize;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

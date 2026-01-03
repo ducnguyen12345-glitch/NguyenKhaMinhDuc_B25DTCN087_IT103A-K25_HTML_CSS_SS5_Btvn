@@ -1,0 +1,25 @@
+.div {
+    text-align: center;
+}
+
+.title {
+    color: #1e90ff;
+}
+
+
+.submit {
+    background-color: #00bfff;
+    color: white;
+}
+
+.input-field {
+    border: 1px solid #1e90ff;
+    width: 200px;
+    height: 30px;
+}
+
+.textarea-field {
+    border: 1px solid #1e90ff;
+    width: 175px;
+    height: 75px;
+}

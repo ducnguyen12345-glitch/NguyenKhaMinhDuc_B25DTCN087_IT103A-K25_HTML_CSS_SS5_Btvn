@@ -1,0 +1,30 @@
+#box {
+    color: burlywood;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+
+.div2 {
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.a:active {
+    color: green;
+    font-size: 30px;
+}
+
+.click {
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.click:focus {
+    background-color: darkkhaki;
+}
